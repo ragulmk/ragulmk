@@ -1,28 +1,58 @@
-## Hi, I'm Ragul 👋
+# Hi, I'm Ragul 👋
 
 **Site Reliability Engineer at Cognizant**, focused on observability, SLOs and reliable delivery.
-I build the tooling that helps teams find problems before their users do: clear dashboards, alerts that matter, and runbooks that make incidents boring.
+
+I build the tooling that helps teams identify problems before they impact users: actionable dashboards, meaningful alerts, measurable reliability targets and incident-ready runbooks.
 
 - 🔭 **Observability:** Prometheus, Grafana, Alertmanager, Splunk (SPL), OpenTelemetry, Loki
-- 🎯 **SRE practice:** SLOs and error budgets, burn-rate alerting, incident response, runbooks
-- 🚀 **Platforms and delivery:** Kubernetes, Helm, Argo CD, Jenkins, GitHub Actions, Docker
+- 🎯 **SRE Practice:** SLOs, SLIs, error budgets, multi-window burn-rate alerting, incident response and runbooks
+- 🚀 **Platforms & Delivery:** Kubernetes, Helm, Argo CD, Jenkins, GitHub Actions, Docker
 - 🛠️ **Automation:** Linux, Bash, Ansible
-- 💼 **Open to** SRE / DevOps roles and freelance work: monitoring setup, CI/CD pipelines, Splunk dashboards, server hardening
+- 💼 **Open to:** SRE / DevOps opportunities and freelance projects involving monitoring, CI/CD, Splunk dashboards and infrastructure reliability
 
-> 🆕 **Latest:** [observability-stack](https://github.com/ragulmk/observability-stack), one-command server monitoring with Slack alerts, runbooks and unit-tested alert rules.
+## 🚀 Featured Projects
 
-### 🛠 Projects
+### 1. spring-boot-slo
+**SLO-driven reliability engineering for a Spring Boot orders service.**
 
-| Project | What it shows | Status |
+A hands-on SRE project demonstrating how to define, measure and protect service reliability using Prometheus and Grafana.
 
-| [observability-stack](https://github.com/ragulmk/observability-stack) | One-command monitoring: metrics, logs, uptime and SSL checks, Slack alerts with runbooks, unit-tested alert rules | ✅ Live [![CI](https://github.com/ragulmk/observability-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/ragulmk/observability-stack/actions) |
-| spring-boot-slo | SLOs, error budgets and multi-window burn-rate alerts for a Spring Boot service, with fault injection | 🔜 Coming soon |
-| linux-ops-toolkit | Bash tools for checks, verified backups and security audits; Ansible hardening with lockout protection | 🔜 Coming soon |
-| jenkins-cicd-pipeline | Jenkins as code, reusable shared library, Trivy security gate, automatic rollback | 🔜 Coming soon |
-| splunk-otel-logs | OpenTelemetry pipeline into Splunk and Loki, Splunk dashboards and alerts as code, SPL cheatsheet | 🔜 Coming soon |
-| k8s-gitops-platform | Argo CD app of apps, production-grade Helm chart, SLO alerts as code, promotion by pull request | 🔜 Coming soon |
+- Defined availability and latency SLIs and SLOs.
+- Implemented Prometheus recording rules and alerting rules.
+- Configured multi-window burn-rate alerts for error-budget consumption.
+- Built Grafana dashboards for SLO health and reliability monitoring.
+- Created k6 load-testing scripts to simulate application traffic.
+- Added chaos experiments for error and latency injection.
+- Documented operational procedures through incident runbooks.
+- Integrated validation into GitHub Actions CI.
 
+**Tech stack:** Spring Boot, Java, Docker, Prometheus, Grafana, PromQL, k6, GitHub Actions.
 
-### 📫 Get in touch
+🔗 **Repository:** https://github.com/ragulmk/spring-boot-slo
 
-[Portfolio](https://ragulmk.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ragulmanikandan) · [Email](mailto:ragulmanikandan478@gmail.com) 
+### 2. observability-stack
+**One-command server monitoring with actionable Slack alerts.**
+
+- Metrics, logs, uptime and SSL certificate monitoring.
+- Slack notifications with operational runbooks.
+- Unit-tested Prometheus alert rules.
+- Automated deployment and configuration.
+
+**Tech stack:** Prometheus, Grafana, Alertmanager, Linux, Bash, Docker.
+
+🔗 **Repository:** https://github.com/ragulmk/observability-stack
+
+## 🛠️ Other Projects
+
+| Project | What it demonstrates | Status |
+|---|---|---|
+| linux-ops-toolkit | Bash automation, verified backups, security audits and Ansible hardening | 🔜 Planned |
+| jenkins-cicd-pipeline | Jenkins as code, reusable shared libraries, Trivy security scanning and rollback | 🔜 Planned |
+| splunk-otel-logs | OpenTelemetry pipelines, Splunk dashboards, alerts as code and SPL | 🔜 Planned |
+| k8s-gitops-platform | Argo CD, Helm, GitOps workflows and SLO monitoring | 🔜 Planned |
+
+## 📫 Get in Touch
+
+- 🌐 [Portfolio](https://ragulmk.github.io/portfolio/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/ragulmanikandan)
+- 📧 [Email](mailto:ragulmanikandan478@gmail.com)
