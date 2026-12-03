@@ -42,13 +42,22 @@ A hands-on SRE project demonstrating how to define, measure and protect service 
 
 🔗 **Repository:** https://github.com/ragulmk/observability-stack
 
+### 3. Splunk-otel-logs
+**Log ingestion and observability pipelines using OpenTelemetry, Splunk, and Grafana/Loki.**
+
+- Configured OpenTelemetry collector and Loki alongside Docker Compose and a Makefile workflow.
+- Added a synthetic log generator (loggen) with unit tests plus setup, test-event, incident, and validation scripts.
+- Packaged a Splunk app_observability app with index, props, macro, saved-search definitions, and service/security views.
+- Provisioned Grafana dashboards, included an SPL cheatsheet, and wired CI validation via GitHub Actions.
+
+**Tech stack:** OpenTelemetry, Splunk, SPL, Grafana, Loki, Docker, Python, GitHub Actions.
+
 ## 🛠️ Other Projects
 
 | Project | What it demonstrates | Status |
 |---|---|---|
 | linux-ops-toolkit | Bash automation, verified backups, security audits and Ansible hardening | 🔜 Planned |
 | jenkins-cicd-pipeline | Jenkins as code, reusable shared libraries, Trivy security scanning and rollback | 🔜 Planned |
-| splunk-otel-logs | OpenTelemetry pipelines, Splunk dashboards, alerts as code and SPL | 🔜 Planned |
 | k8s-gitops-platform | Argo CD, Helm, GitOps workflows and SLO monitoring | 🔜 Planned |
 
 ## 📫 Get in Touch
