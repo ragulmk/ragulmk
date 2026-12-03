@@ -52,6 +52,8 @@ A hands-on SRE project demonstrating how to define, measure and protect service 
 
 **Tech stack:** OpenTelemetry, Splunk, SPL, Grafana, Loki, Docker, Python, GitHub Actions.
 
+🔗 **Repository:** https://github.com/ragulmk/splunk-otel-logs
+
 ## 🛠️ Other Projects
 
 | Project | What it demonstrates | Status |
