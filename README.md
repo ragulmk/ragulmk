@@ -54,13 +54,12 @@ A hands-on SRE project demonstrating how to define, measure and protect service 
 
 🔗 **Repository:** https://github.com/ragulmk/splunk-otel-logs
 
-## 🛠️ Other Projects
+## Currently Building
 
 | Project | What it demonstrates | Status |
 |---|---|---|
-| linux-ops-toolkit | Bash automation, verified backups, security audits and Ansible hardening | 🔜 Planned |
-| jenkins-cicd-pipeline | Jenkins as code, reusable shared libraries, Trivy security scanning and rollback | 🔜 Planned |
-| k8s-gitops-platform | Argo CD, Helm, GitOps workflows and SLO monitoring | 🔜 Planned |
+| [ai-reliability-gateway](https://github.com/ragulmk/ai-reliability-gateway) | LLM reliability, provider failover, circuit breakers, token monitoring and SLO-driven observability | In development |
+| release-guard | Terraform, Kubernetes, GitOps, progressive delivery, security gates and SLO-based automated rollback | Planned |
 
 ## 📫 Get in Touch
 
